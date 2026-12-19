@@ -1,0 +1,36 @@
+round name size_bytes idle_mb loaded_mb rps loadavg
+1 control-jit 139496658 11 23 116389 8.03
+1 control-aot 53551714 12 21 113237 7.98
+./measure.sh: line 13: kill: (23539) - No such process
+1 onnx-jit 139876434 0 0 75537 9.48
+1 onnx-aot 154109794 121 130 117248 8.81
+1 onnx-aot-dedup 108421090 78 86 117589 8.68
+1 sharp-aot 83075170 60 69 117314 9.51
+2 control-jit 139496658 11 24 117326 8.40
+2 control-aot 53551714 12 21 111026 8.20
+./measure.sh: line 13: kill: (24929) - No such process
+2 onnx-jit 139876434 0 0 78246 8.46
+2 onnx-aot 154109794 121 129 115362 8.27
+2 onnx-aot-dedup 108421090 78 86 116468 7.47
+2 sharp-aot 83075170 60 68 118111 7.17
+3 control-jit 139496658 11 24 106800 7.24
+3 control-aot 53551714 9 20 102299 7.21
+./measure.sh: line 13: kill: (26270) - No such process
+3 onnx-jit 139876434 0 0 76271 7.88
+3 onnx-aot 154109794 121 129 103249 8.36
+3 onnx-aot-dedup 108421090 78 86 99596 9.33
+3 sharp-aot 83075170 60 68 90504 12.14
+4 control-jit 139496658 11 23 116295 10.52
+4 control-aot 53551714 12 21 103396 10.82
+./measure.sh: line 13: kill: (27585) - No such process
+4 onnx-jit 139876434 0 0 80255 12.62
+4 onnx-aot 154109794 121 129 115680 12.21
+4 onnx-aot-dedup 108421090 78 86 104530 11.85
+4 sharp-aot 83075170 60 69 103508 11.63
+5 control-jit 139496658 11 23 100837 11.93
+5 control-aot 53551714 12 21 96140 12.54
+./measure.sh: line 13: kill: (29251) - No such process
+5 onnx-jit 139876434 0 0 76400 11.39
+5 onnx-aot 154109794 121 129 103663 11.35
+5 onnx-aot-dedup 108421090 78 86 95976 11.93
+5 sharp-aot 83075170 60 68 110457 11.91

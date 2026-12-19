@@ -1,0 +1,13 @@
+# Linux repro: docker build -f Dockerfile.linux -t aot-linux . && docker run --rm aot-linux
+FROM oven/bun:1.5.0
+RUN apt-get update && apt-get install -y --no-install-recommends curl procps && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY package.json server-control.ts server-onnx.ts ./
+RUN bun install --ignore-scripts
+RUN mkdir dist \
+ && bun build --compile server-control.ts --outfile dist/control-jit \
+ && bun build --compile --aot server-control.ts --outfile dist/control-aot \
+ && bun build --compile server-onnx.ts --outfile dist/onnx-jit \
+ && bun build --compile --aot server-onnx.ts --outfile dist/onnx-aot
+COPY linux-check.sh ./
+CMD ["bash", "linux-check.sh"]
